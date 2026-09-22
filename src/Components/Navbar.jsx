@@ -85,7 +85,7 @@ function Navbar() {
         {/* Action Button & Mobile Toggle */}
         <div className="flex items-center gap-3">
           <a
-            href="/letest-resume.pdf"
+            href="/Chandan Ram.pdf"
             download
             className="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-semibold bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-white shadow-md shadow-cyan-500/20 hover:shadow-cyan-500/30 transition-all duration-200 hover:-translate-y-0.5"
           >
@@ -124,7 +124,7 @@ function Navbar() {
             ))}
             <li className="pt-2">
               <a
-                href="/letest-resume.pdf"
+                href="Chandan Ram.pdf"
                 download
                 onClick={() => setMenuOpen(false)}
                 className="flex items-center justify-center gap-2 w-full py-2.5 rounded-xl text-sm font-semibold bg-gradient-to-r from-cyan-500 to-blue-600 text-white shadow-md"

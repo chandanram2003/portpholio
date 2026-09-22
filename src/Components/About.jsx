@@ -205,7 +205,7 @@ function About() {
               {/* Action Buttons */}
               <div className="mt-8 flex flex-wrap gap-4">
                 <a
-                  href="/letest-resume.pdf"
+                  href="/Chandan Ram.pdf"
                   download
                   className="inline-flex items-center gap-2 px-6 py-3 rounded-xl text-xs sm:text-sm font-semibold bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-white shadow-lg shadow-cyan-500/25 hover:shadow-cyan-500/40 hover:-translate-y-0.5 transition-all"
                 >
