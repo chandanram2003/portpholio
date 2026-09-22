@@ -4,12 +4,19 @@ export const projectsData = [
     title: "Smart Medicine Reminder",
     category: "Full Stack",
     desc: "A full-stack MERN application that helps users manage prescriptions, schedule timely medicine alerts, and securely store medical records with JWT authentication.",
-    technologies: ["React.js", "Node.js", "Express.js", "MongoDB", "JWT", "Tailwind CSS"],
+    technologies: [
+      "React.js",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "JWT",
+      "Tailwind CSS",
+    ],
     features: [
       "Secure JWT user authentication & session management",
       "Automated dose reminders and daily intake scheduling",
       "Prescription history & medical records cloud storage",
-      "Responsive, accessible dashboard for all devices"
+      "Responsive, accessible dashboard for all devices",
     ],
     github: "https://github.com/chandanram2003/medicine-reminder",
     live: "https://github.com/chandanram2003/medicine-reminder",
@@ -17,22 +24,39 @@ export const projectsData = [
     gradient: "from-blue-600 via-indigo-600 to-cyan-500",
   },
   {
-    id: "business-idea-generator",
-    title: "Smart Business Idea Generator",
-    category: "AI & Tools",
-    desc: "An intelligent web application developed during the IBM SkillsBuild program to generate viable, innovative business ideas tailored to market needs using AI.",
-    technologies: ["React.js", "AI Integration", "JavaScript", "Tailwind CSS", "REST API"],
-    features: [
-      "AI-driven concept generation based on custom prompts",
-      "Niche categorization & target demographic analysis",
-      "Monetization model & feasibility breakdown",
-      "One-click idea saving and export options"
+    id: "doctor-appointment",
+    title: "Doctor Appointment System",
+    category: "Full Stack",
+
+    desc: "A full-stack MERN web application that connects patients with doctors, allowing patients to search doctors, view available slots, and book appointments while doctors can manage their appointments and schedules.",
+
+    technologies: [
+      "React.js",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "JWT",
+      "Tailwind CSS",
     ],
-    github: "https://github.com/chandanram2003/business-idea-generator",
-    live: "https://github.com/chandanram2003/business-idea-generator",
-    badge: "IBM SkillsBuild",
-    gradient: "from-purple-600 via-pink-600 to-rose-500",
+
+    features: [
+      "Secure JWT-based authentication for patients and doctors",
+      "Search and view doctor profiles with specialization details",
+      "Book appointments based on available date and time slots",
+      "Doctor dashboard to manage appointments and schedules",
+      "Patient dashboard to view and manage booked appointments",
+      "Responsive UI for desktop, tablet, and mobile devices",
+    ],
+
+    github: "YOUR_DOCTOR_APPOINTMENT_GITHUB_LINK",
+
+    live: "YOUR_DOCTOR_APPOINTMENT_LIVE_LINK",
+
+    badge: "MERN Project",
+
+    gradient: "from-emerald-600 via-teal-600 to-cyan-500",
   },
+
   {
     id: "crud-operations",
     title: "MERN Stack Data & Task Manager",
@@ -43,7 +67,7 @@ export const projectsData = [
       "Complete CRUD architecture with robust schema validation",
       "Optimized MongoDB aggregations and querying",
       "Real-time UI feedback with toast notifications",
-      "Modular controller and router pattern backend"
+      "Modular controller and router pattern backend",
     ],
     github: "https://github.com/chandanram2003/crud-operations",
     live: "https://github.com/chandanram2003/crud-operations",
@@ -60,7 +84,7 @@ export const projectsData = [
       "Glassmorphic design system with ambient background glows",
       "Real PDF certificate modal viewer with direct downloads",
       "Interactive skill category filtering & dynamic role switcher",
-      "100% responsive across mobile, tablet, and widescreen"
+      "100% responsive across mobile, tablet, and widescreen",
     ],
     github: "https://github.com/chandanram2003",
     live: "#home",
@@ -69,4 +93,9 @@ export const projectsData = [
   },
 ];
 
-export const projectCategories = ["All", "Full Stack", "AI & Tools", "Frontend"];
+export const projectCategories = [
+  "All",
+  "Full Stack",
+  "AI & Tools",
+  "Frontend",
+];

@@ -1,6 +1,12 @@
 import { useState } from "react";
 import { projectsData, projectCategories } from "../Data/Project";
-import { FaGithub, FaExternalLinkAlt, FaCode, FaCheckCircle, FaLaptopCode } from "react-icons/fa";
+import {
+  FaGithub,
+  FaExternalLinkAlt,
+  FaCode,
+  FaCheckCircle,
+  FaLaptopCode,
+} from "react-icons/fa";
 
 function Projects() {
   const [selectedCategory, setSelectedCategory] = useState("All");
@@ -11,12 +17,14 @@ function Projects() {
       : projectsData.filter((p) => p.category === selectedCategory);
 
   return (
-    <section id="projects" className="py-24 relative bg-[#090d16] text-slate-100">
+    <section
+      id="projects"
+      className="py-24 relative bg-[#090d16] text-slate-100"
+    >
       {/* Background glow */}
       <div className="absolute top-1/3 right-10 w-96 h-96 bg-cyan-500/5 rounded-full blur-3xl pointer-events-none"></div>
 
       <div className="max-w-6xl mx-auto px-6 relative z-10">
-        
         {/* Section Header */}
         <div className="text-center max-w-2xl mx-auto mb-12">
           <span className="text-xs font-semibold uppercase tracking-wider text-cyan-400 bg-cyan-950/60 border border-cyan-500/30 px-3.5 py-1 rounded-full">
@@ -26,7 +34,8 @@ function Projects() {
             Portfolio <span className="text-gradient">Projects</span>
           </h2>
           <p className="mt-3 text-slate-400 text-base">
-            Engineered full-stack applications solving practical problems with clean code and modern architecture.
+            Engineered full-stack applications solving practical problems with
+            clean code and modern architecture.
           </p>
         </div>
 
@@ -56,11 +65,13 @@ function Projects() {
             >
               <div>
                 {/* Card Top Banner with Gradient */}
-                <div className={`h-36 bg-gradient-to-r ${project.gradient} p-6 flex flex-col justify-between relative overflow-hidden`}>
+                <div
+                  className={`h-36 bg-gradient-to-r ${project.gradient} p-6 flex flex-col justify-between relative overflow-hidden`}
+                >
                   <div className="absolute -right-8 -bottom-8 opacity-15 text-white">
                     <FaLaptopCode size={130} />
                   </div>
-                  
+
                   <div className="flex items-center justify-between relative z-10">
                     <span className="px-3 py-1 rounded-full text-xs font-semibold bg-black/40 backdrop-blur-md text-white border border-white/20">
                       {project.badge}
@@ -88,7 +99,10 @@ function Projects() {
                       Key Highlights:
                     </p>
                     {project.features.map((feat, fIdx) => (
-                      <div key={fIdx} className="flex items-start gap-2 text-xs text-slate-300">
+                      <div
+                        key={fIdx}
+                        className="flex items-start gap-2 text-xs text-slate-300"
+                      >
                         <FaCheckCircle className="text-cyan-400 text-xs mt-0.5 flex-shrink-0" />
                         <span>{feat}</span>
                       </div>
@@ -122,7 +136,7 @@ function Projects() {
                 </a>
 
                 <a
-                  href={project.live}
+                  href="https://medicine-reminder-frontend-rho.vercel.app/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex-1 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-white shadow-md shadow-cyan-500/20 hover:shadow-cyan-500/30 transition-all duration-200"
@@ -131,7 +145,6 @@ function Projects() {
                   Live Demo
                 </a>
               </div>
-
             </div>
           ))}
         </div>
@@ -145,11 +158,14 @@ function Projects() {
             className="inline-flex items-center gap-2.5 px-6 py-3 rounded-2xl glass-panel text-slate-300 hover:text-white border border-white/10 hover:border-cyan-500/40 text-sm font-medium transition-all group"
           >
             <FaCode className="text-cyan-400 group-hover:rotate-12 transition-transform" />
-            <span>Check out more repositories and experiments on my GitHub</span>
-            <span className="text-cyan-400 group-hover:translate-x-1 transition-transform">→</span>
+            <span>
+              Check out more repositories and experiments on my GitHub
+            </span>
+            <span className="text-cyan-400 group-hover:translate-x-1 transition-transform">
+              →
+            </span>
           </a>
         </div>
-
       </div>
     </section>
   );
