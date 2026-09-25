@@ -8,6 +8,7 @@ import {
   FaGitAlt,
   FaGithub,
   FaJava,
+  FaAward,
 } from "react-icons/fa";
 import {
   SiExpress,
@@ -24,8 +25,8 @@ function Skills() {
 
   const skills = [
     // Frontend
-    { name: "React.js", category: "Frontend", level: "Advanced", icon: <FaReact className="text-cyan-400 text-3xl" /> },
-    { name: "JavaScript (ES6+)", category: "Frontend", level: "Advanced", icon: <FaJs className="text-yellow-400 text-3xl" /> },
+    { name: "React.js", category: "Frontend", level: "Advanced", icon: <FaReact className="text-cyan-400 text-3xl" />, hasCert: true },
+    { name: "JavaScript (ES6+)", category: "Frontend", level: "Advanced", icon: <FaJs className="text-yellow-400 text-3xl" />, hasCert: true },
     { name: "Tailwind CSS", category: "Frontend", level: "Advanced", icon: <SiTailwindcss className="text-sky-400 text-3xl" /> },
     { name: "HTML5", category: "Frontend", level: "Experienced", icon: <FaHtml5 className="text-orange-500 text-3xl" /> },
     { name: "CSS3", category: "Frontend", level: "Experienced", icon: <FaCss3Alt className="text-blue-500 text-3xl" /> },
@@ -110,6 +111,16 @@ function Skills() {
               <span className="text-[11px] font-medium text-slate-400 mt-1">
                 {skill.category}
               </span>
+
+              {skill.hasCert && (
+                <a
+                  href="#certificates"
+                  className="mt-2 inline-flex items-center gap-1 text-[10px] font-semibold text-cyan-300 bg-cyan-950/70 border border-cyan-500/30 px-2 py-0.5 rounded-full hover:bg-cyan-500/20 hover:border-cyan-400 transition"
+                  title="View Certificate"
+                >
+                  <FaAward className="text-cyan-400" /> View Cert
+                </a>
+              )}
             </div>
           ))}
         </div>
